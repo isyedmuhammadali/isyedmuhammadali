@@ -1,6 +1,6 @@
 # Hi, I'm Syed Muhammad Ali 👋
 
-🎓 Computer Science Graduate (CGPA: 3.58/4.00)
+🎓 Computer Science Graduate (CGPA: 3.62/4.00)
 
 I am passionate about building intelligent systems that combine Artificial Intelligence, Machine Learning, and Software Development to solve real-world problems. My interests span AI-driven applications, data-driven solutions, full-stack development, and research in emerging AI technologies.
 
